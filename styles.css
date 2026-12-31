@@ -312,7 +312,6 @@ ul { list-style: none; }
     .p-hero__lead { font-size: 0.95rem; text-align: left; }
     .p-hero__btns { flex-direction: column; width: 100%; }
     .p-hero__btns .c-btn { width: 100%; }
-    
     .p-features__grid { gap: 20px; }
     .p-features__card-body { padding: 20px; }
     .p-features__card-title { font-size: 1.2rem; }
